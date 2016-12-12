@@ -17,17 +17,11 @@ The sbatch script was written like this:
 `#SBATCH --mail-user=npslindstrom@gmail.com`
 
 
-`# Add the modules needed for the program(s) your're about to run:`
 `module load bioinfo-tools`
 `module load star/2.5.0a`
-`# module load FASTQC/0.11.5`
 
-
-`# cd to the directory where the data is (of course, use your own user name):`
 `cd /home/nilsl/lncRNA_proj`
 
-
-`# generating genome indices, I have taken the options straight from the STAR manual.`
 
 `star`
  `--runThreadN 8`
