@@ -10,11 +10,11 @@ The sbatch script was written like this:
 
 `#SBATCH -A g2016025`
 `#SBATCH -t 2:00:00`
-`#SBATCH -o ../logs/star.aln.out                 # Name of output directory`
-`#SBATCH -e ../logs/star.aln.err                 # Relative directory for logfiles.`
-`#SBATCH -p node -n 8                            # We have 8 nodes booked I think.`
-`#SBATCH --mail-type=All                         # This means that every event will cause an e-mail to be sent`
-`#SBATCH --mail-user=npslindstrom@gmail.com      # Here you can put in the e-mail addres you want the updates to`
+`#SBATCH -o ../logs/star.aln.out`                 # Name of output directory
+`#SBATCH -e ../logs/star.aln.err`                 # Relative directory for logfiles.
+`#SBATCH -p node -n 8`                            # We have 8 nodes booked I think.
+`#SBATCH --mail-type=All`                         # This means that every event will cause an e-mail to be sent
+`#SBATCH --mail-user=npslindstrom@gmail.com`      # Here you can put in the e-mail addres you want the updates to
 
 
 `# Add the modules needed for the program(s) your're about to run:`
