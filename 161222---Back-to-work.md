@@ -7,3 +7,7 @@ ______________________________________
 Since Linnea has been having the same problem with her alignment I tried to run FastQC on the raw reads and it seems like the reads are actually around 50bp in length. In hindsight this should of course have been the first step of the analysis... 
 
 Anyway, since we generated the genome index supposing that the reads would be closer to 100 this might explain why so many reads are unmapped due to being short. I will try to redo the genome indexing using a sjdboverhang option of 50 rather than 100 and then redo the mapping using this reference. 
+
+_______________________________________
+
+I remade the genome index as detailed above but it made no difference to the mapping. I will continue troubleshooting.
