@@ -1,4 +1,6 @@
-I have been trying to do alignments with star but it seems like it is not working properly. I have been feeding in two duplicates of the same sample but only one alignment file is generated. In the logs it says that 98% of the reads are unmapped due to being to short. I am currently troubleshooting what that might mean.
+I have been suffering from a cold the last few days and had some Christmas time family things so work has been slow but today I getting back to work.
+
+I have been trying to do alignments with star but it seems like it is still not working properly. I have been feeding in two duplicates of the same sample but only one alignment file is generated. In the logs it says that 98% of the reads are unmapped due to being to short. I am currently troubleshooting what that might mean.
 
 ______________________________________
 
