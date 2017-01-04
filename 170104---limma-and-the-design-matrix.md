@@ -1,0 +1,1 @@
+Today I have been spending a few hours trying to troubleshoot and refine the limma script I published here before. The script feels very rough and dirty but it seems to work when doing some testing on known data. I added some lines to write the results as a text file that I can download and examine in excel. 
